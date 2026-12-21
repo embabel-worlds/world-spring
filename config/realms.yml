@@ -4,6 +4,12 @@
 - name: code-model
   repo: https://github.com/embabel-worlds/realm-code-model.git
   version: "main"
+- name: java-code
+  repo: https://github.com/embabel-worlds/realm-java-code.git
+  version: "main"
+- name: java-source-code
+  repo: https://github.com/embabel-worlds/realm-java-source-code.git
+  version: "main"
 - name: jvm-logs
   repo: https://github.com/embabel-worlds/realm-jvm-logs.git
   version: "main"
