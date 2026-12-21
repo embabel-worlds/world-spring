@@ -4,11 +4,23 @@
 - name: code-model
   repo: https://github.com/embabel-worlds/realm-code-model.git
   version: "main"
+- name: java-code
+  repo: https://github.com/embabel-worlds/realm-java-code.git
+  version: "main"
+- name: java-source-code
+  repo: https://github.com/embabel-worlds/realm-java-source-code.git
+  version: "main"
 - name: jvm-logs
   repo: https://github.com/embabel-worlds/realm-jvm-logs.git
   version: "main"
 - name: polyglot-code
   repo: https://github.com/embabel-worlds/realm-polyglot-code.git
+  version: "main"
+- name: java-project
+  repo: https://github.com/embabel-worlds/realm-java-project.git
+  version: "main"
+- name: spring
+  repo: https://github.com/embabel-worlds/realm-spring.git
   version: "main"
 - name: git
   repo: https://github.com/embabel-worlds/realm-git.git
@@ -18,6 +30,9 @@
   version: "main"
 - name: kubernetes
   repo: https://github.com/embabel-worlds/realm-kubernetes.git
+  version: "main"
+- name: elastic-logs
+  repo: https://github.com/embabel-worlds/realm-elastic-logs.git
   version: "main"
 - name: which-change
   repo: https://github.com/embabel-worlds/realm-which-change.git
