@@ -26,6 +26,7 @@ Realms a world adds in its own `config/realms.yml` load beside these.
 | `polyglot-code`, `code-model` | The repository's files, classes and methods, at a commit |
 | `git` | Commits, blame and line history, from a clone |
 | `github` | Pull requests and reviews |
+| `elastic-logs` | Service logs shipped to Elasticsearch: failures by service, and the newest occurrence of each |
 | `kubernetes` | Pods, the version each runs, restarts and crash reasons |
 | `dev-vocabulary` | The types the others share |
 

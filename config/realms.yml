@@ -31,6 +31,9 @@
 - name: kubernetes
   repo: https://github.com/embabel-worlds/realm-kubernetes.git
   version: "main"
+- name: elastic-logs
+  repo: https://github.com/embabel-worlds/realm-elastic-logs.git
+  version: "main"
 - name: which-change
   repo: https://github.com/embabel-worlds/realm-which-change.git
   version: "main"
