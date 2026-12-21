@@ -10,6 +10,12 @@
 - name: polyglot-code
   repo: https://github.com/embabel-worlds/realm-polyglot-code.git
   version: "main"
+- name: java-project
+  repo: https://github.com/embabel-worlds/realm-java-project.git
+  version: "main"
+- name: spring
+  repo: https://github.com/embabel-worlds/realm-spring.git
+  version: "main"
 - name: git
   repo: https://github.com/embabel-worlds/realm-git.git
   version: "main"
